@@ -10,4 +10,7 @@ https://arxiv.org/pdf/1605.00003.pdf
 https://habrahabr.ru/company/ods/blog/327242/
 
 - Main article about CRF  
-https://arxiv.org/pdf/1703.04691v2.pdf
+https://arxiv.org/pdf/1703.04691v2.pdf  
+
+- Different views on time series predictions
+http://www.sciencedirect.com/science/article/pii/S2077188616300245
