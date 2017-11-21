@@ -8,7 +8,7 @@ examples/LSTM_loss.png набор графиков loss при множеств�
 
 В папке model/ можно найти и другие модели, которые мы испробовали, например DenseNet из статьи https://habrahabr.ru/post/327022/
 
-Также провели анализ статьи [A Dual-Stage Attention-Based Recurrent Neural Network for Time Series Prediction] (https://arxiv.org/pdf/1704.02971v4.pdf)
+Также провели анализ статьи [A Dual-Stage Attention-Based Recurrent Neural Network for Time Series Prediction](https://arxiv.org/pdf/1704.02971v4.pdf)
 В основе модели лежит результат работы по изучению внимания человека, в котором говориться, что поведение лучше всего моделируется 2-фазным механизмом внимания. На первом шаге происходит выбор наиболее простых стимулов, в то время, как на втором шаге используется категориальная информация для декодирования данных
 
 ![схема модели](https://github.com/DELTA37/TimeSeries/blob/master/examples/DN-RNN.png?raw=true "Title")
